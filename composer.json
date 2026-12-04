@@ -1,0 +1,19 @@
+{
+    "name": "imi/imidi-quote",
+    "description": "ImiDiQuote",
+    "license": "proprietary",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "ImiDiQuote\\": "src/"
+        }
+    },
+    "extra": {
+        "label": {
+            "en-GB": "ImiDiQuote",
+            "de-DE": "ImiDiQuote"
+        },
+        "shopware-plugin-class": "ImiDiQuote\\ImiDiQuote"
+    }
+}

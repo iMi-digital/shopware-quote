@@ -1,0 +1,13 @@
+{% sw_extends '@Storefront/storefront/page/checkout/cart/index.html.twig' %}
+
+{% block page_checkout_cart_add_promotion %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_checkout_cart_add_product_and_shipping %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

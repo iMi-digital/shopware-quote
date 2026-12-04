@@ -1,0 +1,17 @@
+{% sw_extends '@Storefront/storefront/page/checkout/address/index.html.twig' %}
+
+{% block page_checkout_address_login %}
+    {% if theme_config('zen-checkout-layout') is same as ('two-column') %}
+        {% set cardTitle = 'account.loginHeader'|trans|sw_sanitize %} {# ... @zenit - add compatiblity with AccessManager - NetInventors #}
+
+        {# @deprecated tag:v6.7.0 - @zenit ... block is not neccessary anymoure cause it is identical with Shopware #}
+        {# shopware-block: 016218938f50d76a63d6bd0268e35f7ed47f27750fb2dcf2303392e6a7130812@v6.6.10.1 #}
+        {% block page_checkout_address_login_card %}
+            {% sw_include '@Storefront/storefront/component/account/login.html.twig' with {
+                cardTitle: 'account.loginHeader'|trans|sw_sanitize
+            } %}
+        {% endblock %}
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

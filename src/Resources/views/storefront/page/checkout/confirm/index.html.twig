@@ -1,0 +1,21 @@
+{% sw_extends '@Storefront/storefront/page/checkout/confirm/index.html.twig' %}
+
+{% block page_checkout_confirm_payment %}
+    {% if config('ImiDiQuote.config.enabled') %}
+    <div class="d-none">
+    {% endif %}
+        {{ parent() }}
+    {% if config('ImiDiQuote.config.enabled') %}
+    </div>
+    {% endif %}
+{% endblock %}
+
+{% block page_checkout_confirm_shipping %}
+    {% if config('ImiDiQuote.config.enabled') %}
+    <div class="d-none">
+    {% endif %}
+        {{ parent() }}
+    {% if config('ImiDiQuote.config.enabled') %}
+    </div>
+    {% endif %}
+{% endblock %}
