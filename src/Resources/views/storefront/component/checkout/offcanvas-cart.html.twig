@@ -5,3 +5,9 @@
         {{ parent() }}
     {% endif %}
 {% endblock %}
+
+{% block component_offcanvas_summary %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

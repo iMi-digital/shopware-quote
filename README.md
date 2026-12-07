@@ -19,6 +19,18 @@ bin/console plugin:install --activate ImiDiQuote
 
 Enable it per sales channel in the plugin configuration (`ImiDiQuote.config.enabled`).
 
+## Configuration
+
+All options are set per sales channel. *Override snippets* and *Hide prices* only take effect where *Enable plugin* is on.
+
+| Option | Effect |
+|---|---|
+| Enable plugin | Hides payment, shipping, promotions and related checkout blocks |
+| Override snippets | Replaces cart/order wording with request wording (de-DE, en-GB). Snippets edited in the administration still take precedence. Clear the cache after changing. |
+| Hide prices | Hides prices on product pages, listings, search suggestions, cart, checkout and order history |
+
+Mail templates and documents (except the delivery note headline) are not covered and have to be adjusted in the administration.
+
 ## License
 
 Proprietary, see [LICENSE](LICENSE).

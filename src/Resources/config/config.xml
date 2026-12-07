@@ -8,5 +8,21 @@
             <name>enabled</name>
             <label>Enable plugin</label>
         </input-field>
+
+        <input-field type="bool">
+            <name>overrideSnippets</name>
+            <label>Override snippets</label>
+            <label lang="de-DE">Textbausteine überschreiben</label>
+            <helpText>Replaces cart and order wording with request wording (de-DE, en-GB). Requires "Enable plugin". Clear the cache after changing.</helpText>
+            <helpText lang="de-DE">Ersetzt Warenkorb- und Bestell-Formulierungen durch Anfrage-Formulierungen (de-DE, en-GB). Wirkt nur mit "Enable plugin". Nach dem Umschalten den Cache leeren.</helpText>
+        </input-field>
+
+        <input-field type="bool">
+            <name>hidePrices</name>
+            <label>Hide prices</label>
+            <label lang="de-DE">Preise ausblenden</label>
+            <helpText>Requires "Enable plugin".</helpText>
+            <helpText lang="de-DE">Wirkt nur mit "Enable plugin".</helpText>
+        </input-field>
     </card>
 </config>

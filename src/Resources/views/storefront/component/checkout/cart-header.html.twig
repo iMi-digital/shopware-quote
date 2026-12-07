@@ -1,0 +1,19 @@
+{% sw_extends '@Storefront/storefront/component/checkout/cart-header.html.twig' %}
+
+{% block component_checkout_cart_header_tax_price %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block component_checkout_cart_header_unit_price %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block component_checkout_cart_header_total_price %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

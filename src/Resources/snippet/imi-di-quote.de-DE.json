@@ -1,0 +1,102 @@
+{
+    "account": {
+        "doubleOptInMailConfirmationSuccessfully": "Vielen Dank für die Bestätigung Ihrer E-Mail-Adresse! Sie können Ihre Anfrage nun abschließen.",
+        "editOrder": "Anfrage bearbeiten",
+        "editOrderBackToOrderButton": "Zurück zur Anfrage",
+        "editOrderCancelOrderButton": "Anfrage stornieren",
+        "editOrderCancelOrderModalBodyQuestion": "Sind Sie sicher, dass Sie diese Anfrage stornieren möchten?",
+        "editOrderCancelOrderModalBodyText": "Bitte beachten Sie: Nach der Stornierung kann diese Anfrage nicht mehr bezahlt oder geändert werden. Enthaltene Rabatte und Aktionen entfallen und ein verwendeter Gutscheincode ist unter Umständen nicht erneut einlösbar.",
+        "editOrderCancelOrderModalFooterButton": "Anfrage stornieren",
+        "editOrderCancelOrderModalHeader": "Anfrage stornieren",
+        "editOrderPaymentNotChangeable": "Diese Anfrage wird bereits bearbeitet oder die Zahlungsmethode ist an einen aktiven Rabatt gebunden. Daher ist es nicht mehr möglich, sie zu verändern.",
+        "editOrderPaymentNotChangeableWithRefunds": "Diese Anfrage wird bereits bearbeitet oder die Zahlungsmethode ist an einen aktiven Rabatt gebunden. Daher ist es nicht mehr möglich, sie zu verändern. Stattdessen sollten Sie die Anfrage stornieren und ggf. erneut stellen.",
+        "externalPaymentCanceled": "Wir haben Ihre Anfrage erhalten, aber die Zahlung wurde abgebrochen. Bitte ändern Sie Ihre Zahlungsmethode oder versuchen Sie es erneut.",
+        "externalPaymentExpired": "Wir haben Ihre Anfrage erhalten, aber die Frist für die Zahlungsbestätigung ist abgelaufen. Bitte versuchen Sie es erneut.",
+        "externalPaymentFailure": "Wir haben Ihre Anfrage erhalten, aber wir konnten Ihre Zahlung nicht bearbeiten, bitte ändern Sie die Zahlungsmethode oder versuchen Sie es erneut.",
+        "orderContextMenuCancel": "Anfrage stornieren",
+        "orderContextMenuReorder": "Anfrage wiederholen",
+        "orderDocumentsAriaLabel": "Dokumente von dieser Anfrage",
+        "orderGuestLoginDescription": "Um Ihre Anfrage einsehen zu können, geben Sie bitte zuerst Ihre E-Mail-Adresse sowie die Postleitzahl aus Ihrer verwendeten Rechnungsadresse ein.",
+        "orderGuestLoginWrongCredentials": "Die eingegebenen Daten konnten leider keiner Anfrage zugeordnet werden.",
+        "orderInfoAriaLabel": "Informationen zur Anfrage",
+        "orderLinkRepeat": "Anfrage wiederholen",
+        "orderSummaryAriaLabel": "Zusammenfassung der Anfrage",
+        "ordersInfoEmpty": "Sie haben noch keine Anfragen gestellt.",
+        "ordersLink": "Anfragen",
+        "ordersMetaTitle": "Anfragen",
+        "ordersTitle": "Anfragen",
+        "ordersWelcome": "Ihre letzten Anfragen:",
+        "overviewNewestOrderHeader": "Letzte Anfrage",
+        "profileDeleteAlert": "Nach dem Löschen der persönlichen Daten Ihres Kundenkontos sind Newsletter-Einträge und Bewertungen für Sie nicht mehr zugänglich. Beachten Sie jedoch, dass weiterhin Aufzeichnungen über alle Anfragen gespeichert bleiben, um die gesetzlichen Bestimmungen zu erfüllen."
+    },
+    "checkout": {
+        "addToCartSuccess": "{1} 1 Produkt zur Anfrageliste hinzugefügt.|[0,Inf[ %count% Produkte zur Anfrageliste hinzugefügt.",
+        "addressHeader": "Ihre Informationen",
+        "autoConfirmTermsText": "Mit Ihrer Anfrage akzeptieren Sie unsere %tosModalTagOpen%AGB%tosModalTagClose% und die %revocationModalTagOpen%Widerrufsbelehrung%revocationModalTagClose%.",
+        "autoConfirmTermsTextWithGuarantee": "Mit Ihrer Anfrage akzeptieren Sie unsere %tosModalTagOpen%AGB%tosModalTagClose% und die %revocationModalTagOpen%Widerrufsbelehrung%revocationModalTagClose% und bestätigen %legalGuaranteeNoticeModalTagOpen%Ihre gesetzlichen Gewährleistungsrechte%legalGuaranteeNoticeModalTagClose%.",
+        "billing-address-missing": "Ihre Rechnungsadresse ist nicht mehr verfügbar. Bitte legen Sie in Ihrem Konto eine neue Rechnungsadresse an, bevor Sie mit der Anfrage fortfahren.",
+        "cart-merged-hint": "Die aktuelle Anfrageliste enthält zusätzliche Produkte, die noch von einem früheren Besuch gespeichert waren.",
+        "cartEmpty": "Ihre Anfrageliste ist leer.",
+        "cartHeader": "Anfrageliste",
+        "cartMetaTitle": "Anfrageliste",
+        "cartScreenReaderUpdate": "{1}Anfrageliste enthält eine Position. Der Gesamtwert beträgt %total%.|[0,Inf[Anfrageliste enthält %count% Positionen. Der Gesamtwert beträgt %total%.",
+        "cartTitle": "Anfrageliste",
+        "cartUpdateSuccess": "Anfrageliste aktualisiert.",
+        "confirmHeader": "Anfrage abschließen",
+        "confirmMetaTitle": "Anfrage abschließen",
+        "customerCommentLabel": "Möchten Sie uns etwas über Ihre Anfrage mitteilen?",
+        "emptyCart": "Ihre Anfrageliste ist leer.",
+        "finishHeader": "Vielen Dank für Ihre Anfrage bei %shop%!",
+        "finishMetaTitle": "Anfrage abgeschlossen",
+        "finishPaymentFailed": "Leider ist der Zahlungsprozess fehlgeschlagen. Bitte ändern Sie die Zahlungsart um Ihre Anfrage abzuschließen. <a href=\"%editOrderUrl%\">Zahlung ändern</a>",
+        "finishPaymentHeader": "Die Zahlungsart Ihrer Anfrage wurde zu \"%paymentName%\" geändert!",
+        "finishUpdateHeader": "Vielen Dank für die Aktualisierung Ihrer Anfrage!",
+        "payment-method-blocked": "Die Zahlungsart \"%name%\" ist für Ihre aktuelle Anfrageliste gesperrt.",
+        "payment-method-changed": "Die Zahlungsart \"%oldPaymentMethodName%\" ist für Ihre aktuelle Anfrageliste nicht verfügbar, die Zahlungsart wurde auf \"%newPaymentMethodName%\" geändert.",
+        "proceedLink": "Anfrage absenden",
+        "proceedToCart": "Anfrageliste anzeigen",
+        "proceedToCheckout": "Anfrage absenden",
+        "promotion-discount-added": "Rabatt \"%name%\" wurde der Anfrageliste hinzugefügt",
+        "promotion-discount-deleted": "Rabatt \"%name%\" wurde aus der Anfrageliste gelöscht",
+        "promotion-discount-zero-value": "Die Rabattaktion \"%name%\" wurde eingelöst, reduziert den Preis Ihrer Anfrageliste jedoch nicht.",
+        "promotion-excluded": "Mindestens ein Rabatt wurde wegen Konflikten mit anderen Rabatten aus der Anfrageliste entfernt. Sobald die Bedingungen wieder zutreffen, wird der Rabatt automatisch hinzugefügt.",
+        "promotion-not-eligible": "Der Gutschein-Code wurde gespeichert, aber nicht auf die Anfrageliste angewendet, da die Voraussetzungen dafür nicht zutreffen. Sobald die Voraussetzungen zutreffen, wird er automatisch hinzugefügt.",
+        "promotion-not-eligible-already-added": "Die Rabattaktion zum Gutscheincode \"%name%\" wurde bereits zur Anfrageliste hinzugefügt. Eine Rabattaktion kann pro Anfrage nur einmal angewendet werden.",
+        "promotion-not-eligible-specific-products": "Dieser Gutschein ist nur für bestimmte Artikel gültig, die sich aktuell nicht in Ihrer Anfrageliste befinden.",
+        "promotions-on-cart-price-zero-error": "Die Rabattaktionen \"%promotions%\" wurden nicht angewendet, da die Anfrageliste keine rabattfähigen Produkte enthält.",
+        "registerMetaTitle": "Ihre Informationen",
+        "removeLineItem": "Entferne %lineItemLabel% aus der Anfrageliste",
+        "salutation-missing": "Es wurde keine Anrede konfiguriert, bitte wählen Sie beim Abschluss Ihrer Anfrage eine Anrede aus.",
+        "shipping-address-missing": "Ihre Lieferadresse ist nicht mehr verfügbar. Bitte legen Sie in Ihrem Konto eine neue Lieferadresse an, bevor Sie mit der Anfrage fortfahren.",
+        "shipping-method-blocked": "Die Versandart \"%name%\" ist für Ihre aktuelle Anfrageliste gesperrt.",
+        "shipping-method-changed": "Die Versandart \"%oldShippingMethodName%\" ist für Ihre aktuelle Anfrageliste nicht verfügbar, die Versandart wurde auf \"%newShippingMethodName%\" geändert.",
+        "summaryOffCanvasLabel": "Zusammenfassung der Anfrageliste"
+    },
+    "component": {
+        "product": {
+            "quantitySelect": {
+                "cartUpdateHint": "Das Ändern der Anzahl aktualisiert die Anfrageliste."
+            }
+        }
+    },
+    "detail": {
+        "addProduct": "In die Anfrageliste"
+    },
+    "document": {
+        "deliveryNoteHeadline": "Lieferschein-Nr. %deliveryNoteNumber% für Anfrage Nr. %orderNumber%"
+    },
+    "error": {
+        "CHECKOUT__CART_HASH_MISMATCH": "Produkte oder Preise in Deiner Anfrageliste haben sich möglicherweise geändert. Bitte überprüfe die Anfrageliste, bevor Du die Anfrage absendest.",
+        "CHECKOUT__ORDER_ORDER_ALREADY_PAID": "Die Anfrage mit der Bestellnummer \"%orderNumber%\" wurde bereits bezahlt und kann nicht nachträglich bearbeitet werden.",
+        "CHECKOUT__ORDER_ORDER_CANCELLED": "Die Anfrage mit der Bestellnummer \"%orderNumber%\" wurde storniert und kann nicht nachträglich bearbeitet werden.",
+        "CHECKOUT__ORDER_ORDER_NOT_FOUND": "Diese Anfrage konnte nicht gefunden werden.",
+        "CHECKOUT__ORDER_RESTORATION_FAILED": "Die Anfrage mit der Bestellnummer \"%orderNumber%\" konnte für eine Zahlungsänderung nicht geladen werden.",
+        "addToCartError": "Beim Hinzufügen zur Anfrageliste ist ein Fehler aufgetreten."
+    },
+    "header": {
+        "supportInfo": "<strong>Fragen zu Ihrer Anfrage?</strong><br /><strong><a href=\"tel:+4912345-123456789\">12345-123456789</a></strong> <small>Täglich 7:30 bis 22:00 Uhr</small>"
+    },
+    "listing": {
+        "boxAddProduct": "In die Anfrageliste"
+    }
+}

@@ -1,0 +1,7 @@
+{% sw_extends '@Storefront/storefront/page/checkout/summary.html.twig' %}
+
+{% block page_checkout_summary %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

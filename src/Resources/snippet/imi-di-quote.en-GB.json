@@ -1,0 +1,102 @@
+{
+    "account": {
+        "doubleOptInMailConfirmationSuccessfully": "Thank you for confirming your email address! You can now complete your request.",
+        "editOrder": "Edit request",
+        "editOrderBackToOrderButton": "Back to request",
+        "editOrderCancelOrderButton": "Cancel request",
+        "editOrderCancelOrderModalBodyQuestion": "Are you sure you want to cancel this request?",
+        "editOrderCancelOrderModalBodyText": "Please note: once cancelled, this request can no longer be paid for or changed. Any discounts and promotions it contains will no longer apply, and a voucher code you used may not be redeemable again.",
+        "editOrderCancelOrderModalFooterButton": "Cancel request",
+        "editOrderCancelOrderModalHeader": "Cancel request",
+        "editOrderPaymentNotChangeable": "This request is already being processed or has an active discount tied to the payment method, therefore you cannot edit it anymore.",
+        "editOrderPaymentNotChangeableWithRefunds": "This request is already being processed or has an active discount tied to the payment method, therefore you cannot edit it anymore. Please cancel your request and submit it again.",
+        "externalPaymentCanceled": "We have received your request, but the payment was aborted. Please change your payment method or try again.",
+        "externalPaymentExpired": "We have received your request, but the payment process has expired. Please try again.",
+        "externalPaymentFailure": "We have received your request, but we were not able to process your payment, please change the payment method or try again.",
+        "orderContextMenuCancel": "Cancel request",
+        "orderContextMenuReorder": "Repeat request",
+        "orderDocumentsAriaLabel": "Documents of this request",
+        "orderGuestLoginDescription": "To view your request, please enter your mail address and the postal code given with your billing address.",
+        "orderGuestLoginWrongCredentials": "The given data could not be associated with a request.",
+        "orderInfoAriaLabel": "Information about this request",
+        "orderLinkRepeat": "Repeat request",
+        "orderSummaryAriaLabel": "Summary of this request",
+        "ordersInfoEmpty": "You have not submitted any requests yet.",
+        "ordersLink": "Requests",
+        "ordersMetaTitle": "Requests",
+        "ordersTitle": "Requests",
+        "ordersWelcome": "Your recent requests:",
+        "overviewNewestOrderHeader": "Last request",
+        "profileDeleteAlert": "After deleting your customer account personal data, newsletter entries and reviews won't be accessible to you anymore. Note that records of all requests will be kept nonetheless in order to fulfill legal regulations."
+    },
+    "checkout": {
+        "addToCartSuccess": "{1} 1 product added to your request list.|[0,Inf[ %count% products added to your request list.",
+        "addressHeader": "Your information",
+        "autoConfirmTermsText": "By submitting your request you accept our %tosModalTagOpen%Terms and Conditions%tosModalTagClose% and %revocationModalTagOpen%cancellation policy%revocationModalTagClose%.",
+        "autoConfirmTermsTextWithGuarantee": "By submitting your request you accept our %tosModalTagOpen%Terms and Conditions%tosModalTagClose%, %revocationModalTagOpen%cancellation policy%revocationModalTagClose% and acknowledge %legalGuaranteeNoticeModalTagOpen%your legal guarantee rights%legalGuaranteeNoticeModalTagClose%.",
+        "billing-address-missing": "Your billing address is no longer available. Please add a new billing address to your account before you continue with your request.",
+        "cart-merged-hint": "The current request list contains additional products that have been added and saved during a previous visit.",
+        "cartEmpty": "Your request list is empty.",
+        "cartHeader": "Request list",
+        "cartMetaTitle": "Request list",
+        "cartScreenReaderUpdate": "{1}Request list contains one item. The total value is %total%.|[0,Inf[Request list contains %count% items. The total value is %total%.",
+        "cartTitle": "Request list",
+        "cartUpdateSuccess": "Request list updated.",
+        "confirmHeader": "Complete request",
+        "confirmMetaTitle": "Complete request",
+        "customerCommentLabel": "Would you like to tell us anything about your request?",
+        "emptyCart": "Your request list is empty.",
+        "finishHeader": "Thank you for your request with %shop%!",
+        "finishMetaTitle": "Request finished",
+        "finishPaymentFailed": "Unfortunately, the payment process went wrong. Please change your payment method to finish your request. <a href=\"%editOrderUrl%\">Change payment method</a>",
+        "finishPaymentHeader": "Your request's payment method has been changed to %paymentName%!",
+        "finishUpdateHeader": "Thank you for updating your request!",
+        "payment-method-blocked": "The payment method \"%name%\" is blocked for your current request list.",
+        "payment-method-changed": "\"%oldPaymentMethodName%\" payment is not available for your current request list, the payment was changed to \"%newPaymentMethodName%\".",
+        "proceedLink": "Submit request",
+        "proceedToCart": "Display request list",
+        "proceedToCheckout": "Submit request",
+        "promotion-discount-added": "Discount \"%name%\" has been added to the request list",
+        "promotion-discount-deleted": "Discount \"%name%\" has been removed from the request list",
+        "promotion-discount-zero-value": "The promotion \"%name%\" was redeemed, but it does not reduce the price of your request list.",
+        "promotion-excluded": "One or more discounts have been removed from the request list, due to conflicts with other discounts. Once the conditions are met again, the discounts will be applied automatically.",
+        "promotion-not-eligible": "Promotion code valid - however, not all conditions were met and the discount was not applied to the request list. Once all conditions are met, the discount will be applied automatically.",
+        "promotion-not-eligible-already-added": "The promotion for code \"%name%\" has already been added to your request list. A promotion can only be applied once per request.",
+        "promotion-not-eligible-specific-products": "This promo code is only valid for specific products not currently in your request list.",
+        "promotions-on-cart-price-zero-error": "Promotions \"%promotions%\" were not applied because the request list does not contain any discountable products.",
+        "registerMetaTitle": "Your information",
+        "removeLineItem": "Remove %lineItemLabel% from request list",
+        "salutation-missing": "A salutation is missing from your profile, please choose one when completing your request.",
+        "shipping-address-missing": "Your shipping address is no longer available. Please add a new shipping address to your account before you continue with your request.",
+        "shipping-method-blocked": "The shipping method \"%name%\" is blocked for your current request list.",
+        "shipping-method-changed": "\"%oldShippingMethodName%\" shipping is not available for your current request list, the shipping was changed to \"%newShippingMethodName%\".",
+        "summaryOffCanvasLabel": "Request list summary"
+    },
+    "component": {
+        "product": {
+            "quantitySelect": {
+                "cartUpdateHint": "Changing the quantity updates the request list."
+            }
+        }
+    },
+    "detail": {
+        "addProduct": "Add to request list"
+    },
+    "document": {
+        "deliveryNoteHeadline": "Delivery note %deliveryNoteNumber% for Request %orderNumber%"
+    },
+    "error": {
+        "CHECKOUT__CART_HASH_MISMATCH": "Products or prices in your request list may have changed. Please check your request list before submitting your request.",
+        "CHECKOUT__ORDER_ORDER_ALREADY_PAID": "The request with the order number \"%orderNumber%\" was already paid and cannot be edited afterwards.",
+        "CHECKOUT__ORDER_ORDER_CANCELLED": "The request with the order number \"%orderNumber%\" was canceled and cannot be edited afterwards.",
+        "CHECKOUT__ORDER_ORDER_NOT_FOUND": "This request could not be found.",
+        "CHECKOUT__ORDER_RESTORATION_FAILED": "The request with the order number \"%orderNumber%\" could not be loaded for a payment change.",
+        "addToCartError": "An error occurred while trying to add items to the request list."
+    },
+    "header": {
+        "supportInfo": "<strong>Questions regarding your request?</strong><br /><strong><a href=\"tel:+4912345-123456789\">12345-123456789</a></strong> <small>Daily from 7:30 am to 10:00 pm</small>"
+    },
+    "listing": {
+        "boxAddProduct": "Add to request list"
+    }
+}

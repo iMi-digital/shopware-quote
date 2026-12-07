@@ -1,0 +1,10 @@
+{% sw_extends '@Storefront/storefront/component/product/feature/types/feature-reference-price.html.twig' %}
+
+{% block component_product_feature_list_item_base_content_value %}
+    {% if (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {# Purchase unit only, without the reference price #}
+        {{ value.purchaseUnit|sw_sanitize }} {{ value.unitName|sw_sanitize }}
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

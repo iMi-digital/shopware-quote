@@ -7,18 +7,27 @@
     {% if page.cart.lineItems|length > 0 %}
         <span class="badge bg-primary header-cart-badge">{{ page.cart.lineItems|length }}</span>
     {% endif %}
-    <span class="header-cart-total d-none d-sm-inline-block ms-sm-2">
-        {{ page.cart.price.positionPrice|currency }}
-    </span>
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        <span class="header-cart-total d-none d-sm-inline-block ms-sm-2">
+            {{ page.cart.price.positionPrice|currency }}
+        </span>
+    {% endif %}
 
     {# Live updates of the cart will be shown by the offcanvas #}
     <span
         class="visually-hidden"
         id="cart-widget-aria-label"
     >
-        {{ 'checkout.cartScreenReaderUpdate'|trans({
+        {% if (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+            {# Core label without the total, so screen readers get no price either #}
+            {{ 'checkout.cartHeader'|trans|sw_sanitize }}: {{ 'checkout.itemCounter'|trans({
                 '%count%': page.cart.lineItems|length,
-                '%total%': page.cart.price.positionPrice|currency,
             })|sw_sanitize }}
+        {% else %}
+            {{ 'checkout.cartScreenReaderUpdate'|trans({
+                    '%count%': page.cart.lineItems|length,
+                    '%total%': page.cart.price.positionPrice|currency,
+                })|sw_sanitize }}
+        {% endif %}
     </span>
 {% endblock %}

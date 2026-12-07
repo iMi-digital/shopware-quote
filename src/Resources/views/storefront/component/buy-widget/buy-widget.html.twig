@@ -1,0 +1,31 @@
+{% sw_extends '@Storefront/storefront/component/buy-widget/buy-widget.html.twig' %}
+
+{% block buy_widget_data_rich_snippet_price_range %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block buy_widget_data_rich_snippet_price_currency %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block buy_widget_price %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block buy_widget_price_unit_reference_content %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block buy_widget_tax %}
+    {% if not (config('ImiDiQuote.config.enabled') and config('ImiDiQuote.config.hidePrices')) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
