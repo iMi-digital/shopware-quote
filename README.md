@@ -25,7 +25,7 @@ All options are set per sales channel. *Override snippets* and *Hide prices* onl
 
 | Option | Effect |
 |---|---|
-| Enable plugin | Hides payment, shipping, promotions and related checkout blocks |
+| Enable plugin | Hides payment, shipping, promotions and related checkout blocks, plus payment, shipping and tracking details in the order history |
 | Override snippets | Replaces cart/order wording with request wording (de-DE, en-GB). Snippets edited in the administration still take precedence. Clear the cache after changing. |
 | Hide prices | Hides prices on product pages, listings, search suggestions, cart, checkout and order history |
 

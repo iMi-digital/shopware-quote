@@ -1,0 +1,32 @@
+{% sw_extends '@Storefront/storefront/page/account/order-history/order-item.html.twig' %}
+
+{# A request has no payment or delivery, so the status and method columns are hidden #}
+{% block page_account_order_item_order_table_header_col %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_order_table_body_cell_shipping_status %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_order_table_body_cell_payment_status %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_order_table_body_cell_payment_method %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_order_table_body_cell_shipping_method %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

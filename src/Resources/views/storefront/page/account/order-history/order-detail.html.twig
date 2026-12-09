@@ -23,3 +23,21 @@
         {{ parent() }}
     {% endif %}
 {% endblock %}
+
+{% block page_account_order_item_detail_payment_method %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_detail_shipping_method %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+{% block page_account_order_item_detail_tracking_code %}
+    {% if not config('ImiDiQuote.config.enabled') %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
